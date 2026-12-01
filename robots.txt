@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bekiryazici94-pixel.github.io/galaxy-studio/sitemap.xml
